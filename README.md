@@ -1,6 +1,6 @@
 # Alarm keypad firmware
 
-This is the project firmware for Arduino Nano.
+This is the project firmware for Arduino Pro Micro.
 Entered keypad keys are sent through USB serial line.
 
 You can find the PCB details on [its dedicated repository](https://github.com/alarm-keypad/pcb).

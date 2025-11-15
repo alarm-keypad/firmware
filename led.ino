@@ -17,8 +17,8 @@ along with this program; if not, write to the Free Software
 Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
 */
 
-byte pin_led_1 = 11;  // armed
-byte pin_led_2 = 12;  // disarmed
+byte pin_led_1 = 20;  // armed
+byte pin_led_2 = 21;  // disarmed
 
 #define LED_STATE_IDLE 0x0
 #define LED_STATE_ARMED 0x1
