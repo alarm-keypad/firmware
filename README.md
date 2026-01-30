@@ -16,6 +16,10 @@ To connect to serial console, you can use picocom:
 ```
 picocom -b 9600 --omap crlf /dev/ttyUSB0
 ```
+or sometimes:
+```
+picocom -b 9600 --omap crlf /dev/ttyACM0
+```
 (use `CTRL+A-X` to exit).
 
 From there you can send the following commands:
